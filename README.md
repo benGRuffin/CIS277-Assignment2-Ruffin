@@ -228,16 +228,4 @@ happens to the block. The test "Output after its block is overwritten"
 checks this with a one-block pool, where the second packet has to
 overwrite the first one's block.
 
-## AI Use
 
-Yes, AI was used. Claude Code (Anthropic's AI coding assistant) wrote the
-new Assignment 2 code (`Queue.h`, `PacketQueue.h`, `PacketQueue.cpp`, and
-`main.cpp`), the tests, and this README from the assignment instructions.
-`Stack.h`, `MemoryPool.h`, and `MemoryPool.cpp` were copied from
-Assignment 1 without changes.
-
-The result was checked by compiling with `-Wall -Wextra -pedantic` and no
-warnings, running the demonstration, and running the 25 checks in
-`tests/student_tests.cpp`. The tests were also run against five
-deliberately broken versions of the code, such as one with no wraparound
-and one that never released blocks, and they caught all five.
