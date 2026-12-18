@@ -1,0 +1,10 @@
+# Build output
+*.exe
+*.o
+*.obj
+packet_queue
+student_tests
+cmake-build-*/
+
+# CLion project files
+.idea/
